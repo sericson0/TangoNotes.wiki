@@ -93,8 +93,8 @@ Image of Lorena steping close to GP's axis to start a colgada
 ![image-5](https://github.com/user-attachments/assets/8fbebfe1-dad5-43c6-b758-92c321013b3d)
 
 
-[!IMPORTANT] 
+> [!IMPORTANT] 
 Back goes into the arm without arching.
 
-[!TIP]
+> [!TIP]
  Project push to exit, instead of falling out.
